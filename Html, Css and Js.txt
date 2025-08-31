@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Digital Portfolio</div>
+                <ul class="nav-links">
+                    <li><a href="#problem">Problem</a></li>
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#users">End Users</a></li>
+                    <li><a href="#tools">Tools</a></li>
+                    <li><a href="#design">Design</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#screenshots">Screenshots</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="hero">
+            <h1>Digital Portfolio</h1>
+            <p>STUDENT NAME: Nandhini K | REGISTER NO: 24BCS106 | DEPARTMENT: Bachalor of Computer Science</p>
+            <p>COLLEGE: Government Arts and Science(Autonomous), Coimbatore/Bharthiyar University</p>
+            <a href="#conclusion" class="btn">View My Work</a>
+        </section>
+    </div>
+
+    <div class="container">
+        <!-- Problem Statement -->
+        <section id="problem" class="problem-statement">
+            <h2 class="section-title">Problem Statement</h2>
+            <p>Students often struggle to showcase their skills, projects, and achievements in a structured and visually appealing manner. Traditional resumes and CVs are limited in expressing the depth of a student's capabilities, especially for those in technical and creative fields.</p>
+            <p>The problem is the lack of a personalized, easily accessible platform that allows students to dynamically present their work, reflect their personality, and stand out to potential employers or academic institutions.</p>
+        </section>
+
+        <!-- Project Overview -->
+        <section id="overview">
+            <h2 class="section-title">Project Overview</h2>
+            <div class="overview-content">
+                <div class="overview-text">
+                    <p>This digital portfolio is a responsive web application designed to help students showcase their academic projects, skills, and achievements. It provides a modern, professional online presence that can be shared easily with potential employers or academic institutions.</p>
+                    <p>The portfolio includes sections for project descriptions, technical skills, visual representations of work, and contact information. It is built with HTML, CSS, and JavaScript to ensure compatibility across devices and platforms.</p>
+                    <p>The design focuses on usability and visual appeal, with a clean interface that highlights the student's work without unnecessary distractions.</p>
+                </div>
+                <div class="overview-image">
+                    <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Project Overview">
+                </div>
+            </div>
+        </section>
+
+        <!-- End Users -->
+        <section id="users">
+            <h2 class="section-title">Who Are The End Users?</h2>
+            <div class="user-cards">
+                <div class="user-card">
+                    <i class="fas fa-user-graduate"></i>
+                    <h3>Students</h3>
+                    <p>University and college students looking to showcase their work to potential employers</p>
+                </div>
+                <div class="user-card">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <h3>Educators</h3>
+                    <p>Teachers and professors who want to display their research and teaching portfolio</p>
+                </div>
+                <div class="user-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Freelancers</h3>
+                    <p>Creative professionals showcasing their projects to attract clients</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tools and Technologies -->
+        <section id="tools">
+            <h2 class="section-title">Tools and Technologies</h2>
+            <div class="tools-grid">
+                <div class="tool-item">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5</h3>
+                </div>
+                <div class="tool-item">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS3</h3>
+                </div>
+                <div class="tool-item">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="tool-item">
+                    <i class="fab fa-git-alt"></i>
+                    <h3>Git</h3>
+                </div>
+                <div class="tool-item">
+                    <i class="fab fa-github"></i>
+                    <h3>GitHub</h3>
+                </div>
+                <div class="tool-item">
+                    <i class="fas fa-palette"></i>
+                    <h3>UI/UX Design</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="design">
+            <h2 class="section-title">Portfolio Design and Layout</h2>
+            <div class="design-content">
+                <div class="design-text">
+                    <p>The portfolio features a clean, modern design with a focus on usability and visual hierarchy. The color scheme is professional yet engaging, with a gradient background that adds depth to the design.</p>
+                    <p>The layout is fully responsive, ensuring optimal viewing on mobile devices, tablets, and desktops. Each section is clearly defined with consistent spacing and typography throughout.</p>
+                    <p>Interactive elements include hover effects on cards and buttons, smooth scrolling navigation, and a visually appealing gallery for project screenshots.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="features">
+            <h2 class="section-title">Features and Functionality</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Responsive Design</h3>
+                    <p>Adapts seamlessly to all screen sizes and devices for optimal viewing experience</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>Modern UI</h3>
+                    <p>Clean and professional interface with thoughtful animations and transitions</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-code"></i>
+                    <h3>Semantic HTML</h3>
+                    <p>Well-structured code using semantic elements for better accessibility and SEO</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-rocket"></i>
+                    <h3>Fast Loading</h3>
+                    <p>Optimized assets and efficient code for quick page loads and smooth performance</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-share-alt"></i>
+                    <h3>Easy Sharing</h3>
+                    <p>Simple URL that can be easily shared with employers, clients, or academic institutions</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-customize"></i>
+                    <h3>Customizable</h3>
+                    <p>Easy to personalize with your own content, colors, and styling to match your brand</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results and Screenshots -->
+        <section id="screenshots">
+            <h2 class="section-title">Results and Screenshots</h2>
+            <div class="screenshot-gallery">
+                <div class="screenshot-item">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Screenshot 1">
+                </div>
+                <div class="screenshot-item">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Screenshot 2">
+                </div>
+                <div class="screenshot-item">
+                    <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Screenshot 3">
+                </div>
+            </div>
+        </section>
+
+        <!-- Conclusion -->
+        <section id="conclusion" class="conclusion">
+            <h2 class="section-title">Conclusion</h2>
+            <p>This digital portfolio successfully addresses the need for students to showcase their work in a professional, accessible, and visually appealing manner. The responsive design ensures that the portfolio looks great on all devices, while the clean interface keeps the focus on the content.</p>
+            <p>Future enhancements could include a content management system for easier updates, integration with GitHub to automatically pull project data, and additional customization options for different academic disciplines.</p>
+            <p>Overall, this project demonstrates the effective use of web technologies to solve a real-world problem faced by students and professionals alike.</p>
+        </section>
+
+        <!-- GitHub Link -->
+        <section class="github-section">
+            <h2 class="section-title">GitHub Repository</h2>
+            <p>Explore the code and documentation for this project on GitHub</p>
+            <a href="https://github.com/username/digital-portfolio" class="btn" target="_blank">
+                <i class="fab fa-github"></i> View on GitHub
+            </a>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2025 Nandhini Digital Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+--------------------------------------------------------------------------
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --primary: #4e54c8;
+    --secondary: #8f94fb;
+    --accent: #ff6b6b;
+    --dark: #333;
+    --light: #f8f9fa;
+    --gray: #6c757d;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    margin-bottom: 30px;
+    transition: transform 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+}
+
+h1, h2, h3 {
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+p {
+    margin-bottom: 15px;
+    color: var(--gray);
+}
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    color: white;
+    padding: 12px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+
+/* Header Styles */
+header {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 80px 0;
+    color: white;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    color: white;
+}
+
+/* Section Titles */
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    margin: 10px auto;
+}
+
+/* Problem Statement */
+.problem-statement {
+    border-left: 5px solid var(--accent);
+}
+
+/* Project Overview */
+.overview-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.overview-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.overview-image {
+    flex: 1;
+    min-width: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.overview-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.overview-image:hover img {
+    transform: scale(1.05);
+}
+
+/* End Users */
+.user-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.user-card {
+    background: var(--light);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    flex: 1;
+    min-width: 250px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.user-card i {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+/* Tools & Technologies */
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.tool-item {
+    background: var(--light);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.tool-item:hover {
+    transform: translateY(-5px);
+}
+
+.tool-item i {
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+/* Portfolio Design */
+.design-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.design-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.color-palette {
+    flex: 1;
+    min-width: 300px;
+}
+
+.color-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 10px;
+}
+
+.color-item {
+    height: 80px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+}
+
+/* Features */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.feature-item {
+    background: var(--light);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.feature-item i {
+    color: var(--accent);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+/* Results & Screenshots */
+.screenshot-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.screenshot-item {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.screenshot-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.screenshot-item:hover img {
+    transform: scale(1.1);
+}
+
+/* Conclusion */
+.conclusion {
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    color: white;
+}
+
+.conclusion h2, .conclusion p {
+    color: white;
+}
+
+/* GitHub Link */
+.github-section {
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px 0;
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+}
+
+
+--------------------------------
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --primary: #4e54c8;
+    --secondary: #8f94fb;
+    --accent: #ff6b6b;
+    --dark: #333;
+    --light: #f8f9fa;
+    --gray: #6c757d;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    margin-bottom: 30px;
+    transition: transform 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+}
+
+h1, h2, h3 {
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+p {
+    margin-bottom: 15px;
+    color: var(--gray);
+}
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    color: white;
+    padding: 12px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+
+/* Header Styles */
+header {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 0;
+    color: white;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    color: white;
+}
+
+/* Section Titles */
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    margin: 10px auto;
+}
+
+/* Problem Statement */
+.problem-statement {
+    border-left: 5px solid var(--accent);
+}
+
+/* Project Overview */
+.overview-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.overview-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.overview-image {
+    flex: 1;
+    min-width: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.overview-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.overview-image:hover img {
+    transform: scale(1.05);
+}
+
+/* End Users */
+.user-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.user-card {
+    background: var(--light);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    flex: 1;
+    min-width: 250px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.user-card i {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+/* Tools & Technologies */
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.tool-item {
+    background: var(--light);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.tool-item:hover {
+    transform: translateY(-5px);
+}
+
+.tool-item i {
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+/* Portfolio Design */
+.design-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.design-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.color-palette {
+    flex: 1;
+    min-width: 300px;
+}
+
+.color-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 10px;
+}
+
+.color-item {
+    height: 80px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+}
+
+/* Features */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.feature-item {
+    background: var(--light);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.feature-item i {
+    color: var(--accent);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+/* Results & Screenshots */
+.screenshot-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.screenshot-item {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.screenshot-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.screenshot-item:hover img {
+    transform: scale(1.1);
+}
+
+/* Conclusion */
+.conclusion {
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    color: white;
+}
+
+.conclusion h2, .conclusion p {
+    color: white;
+}
+
+/* GitHub Link */
+.github-section {
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px 0;
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+}
